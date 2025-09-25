@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".MainActivity"
+    android:background="#97B468">
+
+    <TextView
+        android:id="@+id/TV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Name is"
+        android:textSize="30sp"
+        android:textColor="#000000"
+        android:fontFamily="cursive"
+        android:textAlignment="center" />
+
+    <EditText
+        android:id="@+id/ED"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Enter Your Name"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/BT"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:text="Submit"
+        android:textSize="15sp"
+        android:padding="10dp" />
+</LinearLayout>
